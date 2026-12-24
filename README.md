@@ -2,6 +2,10 @@
     <img src="https://github.com/hydropix/TranslateBookWithLLM/blob/main/src/web/static/TBL-Logo.png?raw=true" alt="Logo de l'application">
 </p>
 
+<p align="center">
+  <a href="https://x.com/Womanhood1877"><img alt="Fork contact on X · @Womanhood1877" src="https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=27272A"></a>
+</p>
+
 *TBL is a Python application designed for large-scale text translation, such as entire books (.EPUB), subtitle file (.SRT) and plain text, leveraging local LLMs via the **Ollama** API or **Gemini** API. The tool offers both a **web interface** for ease of use and a command-line interface for advanced users.*
 
 ## Features
